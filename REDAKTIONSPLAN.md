@@ -264,6 +264,51 @@ Innerhalb P1 zuerst #14 Entlassmanagement (1.300 SV, größte Einzelchance) und 
     `standardarbeit-pflege-zustaendigkeit.webp`. Kein generiertes Motiv.
   - **Sämtliche Board-Werte sind erfundene Beispieldaten** und im Text beider Sprachen als solche benannt.
   - **Offen:** Beim Schreiben von #20, #22 und #27 hierher verlinken.
+- ✅ **Verbesserungskarten im Krankenhaus** — `/de/verbesserungskarte/` · EN: `/en/improvement-cards/`
+  (02.12.2026, Auftragsartikel außerhalb des Plans, nach SCHREIBANWEISUNG geschrieben, zusammen mit der
+  Anwendung „Verbesserungskarten Station 4B" entstanden)
+  - **Fokuskeyword:** verbesserungskarte · **Sekundär:** verbesserungskarten krankenhaus, ideenkarte station,
+    kaizen karte. Kein Suchvolumen erhoben (nicht in der Sistrix-Analyse).
+  - **Rolle:** Spoke (1.624 W DE / 1.798 W EN, gemessen mit `len(body.split())` am Markdown-Body ohne Front
+    Matter). **Meta Title:** „Verbesserungskarte: Ideen mit Verlauf | Lean Hospital" (53 Z.) /
+    „Improvement Cards: Ideas with a History | Lean Hospital" (55 Z.). **Meta Description:** 149 / 139 Z.
+    **Interne Links:** → Pillar #1, → Standardarbeit in der Pflege, → Visuelles Management.
+  - **Kernthese:** Wer eine Karte einreicht, muss jederzeit sehen, wo sie steht und was mit ihr passiert ist
+    (Verlauf je Karte). Ideen sterben, wenn niemand antwortet.
+  - **Quellen und Zahlen:** Evans et al., Qual Saf Health Care 2006;15(1):39–43 (PMID 16456208): 186 Ärzte
+    und 587 Pflegekräfte in sechs Krankenhäusern in South Australia; häufigstes Meldehindernis fehlende
+    Rückmeldung, 57,7 % (Ärzte) / 61,8 % (Pflege). Schwappach & Gehring, Eur J Cancer Care
+    2015;24(3):395–403 (PMID 25287114): 1 013 Befragte aus neun onkologischen Abteilungen, Rücklauf 65 %,
+    37 % schwiegen mindestens einmal trotz Information, die einen Zwischenfall hätte verhindern können.
+    Beide Studien betreffen Zwischenfallmeldungen/Sicherheitsbedenken; die Übertragung auf
+    Verbesserungsideen ist im Text ausdrücklich als nicht gemessen benannt. Verworfen: die „85 %"-Zahl zum
+    Schweigen von Mitarbeitenden (Morrison/Milliken) — Stichprobe MBA-Studierende, Primärquelle nicht
+    abrufbar.
+  - **Abgrenzung zu #10 (kontinuierlicher verbesserungsprozess):** #10 bleibt die **Methode** (KVP/Kaizen,
+    drei Ebenen, Werkzeugtabelle, Einführung in sechs Schritten, warum Programme einschlafen). Hier steht
+    das **Instrument auf Stationsebene**: die einzelne Karte, ihre Felder, ihre Phasen und der Verlauf als
+    Rückkanal an die einreichende Person. KVP wird nur in einem Satz eingeordnet.
+  - **Abgrenzung zu #3 (huddle board):** Der Huddle erscheint nur als Ort, an dem Karten bearbeitet werden
+    (Halbsatz-Definition). Aufbau des Boards, 15-Minuten-Ablauf und Kennzahlen bleiben #3.
+  - **Abgrenzung zu #21 (pdca zyklus pflege):** PDCA dient nur als Gerüst der fünf Kartenphasen (eine
+    Tabelle). Die vier Phasen im Detail, QM-Verankerung und die Abgrenzung zum Pflegeprozess bleiben #21.
+  - **Abgrenzung zu #6 (visual management):** Sichtbarkeit wird nur als Argument für den Touchscreen
+    genutzt und auf den Bestandspost verlinkt.
+  - **Board-Vorlage:** `assets/pbmx/verbesserungskarten-board.pbmx` („Verbesserungskarten Station 4B",
+    1920×1080, Touchscreen, DE/EN/FR umschaltbar, eigene Beispieldaten ohne Server/Hub; drei
+    Bildschirmseiten — Übersicht, Kartendetail mit Verlauf, Neue Karte) über `downloads:` und als
+    Inline-Link. Kein sichtbarer Link auf `peakboard.com` oder `templates.peakboard.com`.
+  - **Bilder:** echte Screenshots der Anwendung, deshalb `image_full: true` + `bg_alternative: true` und
+    `ai_disclosure.image: screenshot`. Hero: `assets/img/posts/verbesserungskarten.png` (Übersicht, DE).
+    Inline: `verbesserungskarten-verlauf.webp` (Kartendetail VK-0402 mit Verlauf, DE),
+    `verbesserungskarten-neue-karte-fr.webp` (Neue Karte auf Französisch, zeigt die Sprachumschaltung).
+    Kein generiertes Motiv.
+  - **Sämtliche Board-Werte sind erfundene Beispieldaten** (VK-0402, Anna K., M. Weber, Suchzeit 12 → 3 Min.)
+    und im Text beider Sprachen als solche benannt.
+  - **Prüfung:** Bilder und `.pbmx` liegen vor (echte Screenshots der Web Runtime). Lokal kein Jekyll-Build
+    (Ruby/Bundler nicht installiert) — Messungen am Quelltext, Titel/H1/FAQPage/Bilder an der
+    veröffentlichten Seite geprüft.
+  - **Offen:** Beim Schreiben von #3, #10 und #21 hierher verlinken.
 - Warum Überfüllung der Notaufnahme ein Sicherheitsproblem ist — `/de/warum-ueberfuellung-der-notaufnahme-ein-sicherheitsproblem-ist/`
 - Die OP-Sicherheitscheckliste: Was die Evidenz wirklich zeigt — `/de/die-op-sicherheitscheckliste-was-die-evidenz-wirklich-zeigt/`
 - Die Fünf-Punkt-Checkliste, die Infektionen auf null brachte — `/de/die-fuenf-punkt-checkliste-die-infektionen-auf-null-brachte/`
