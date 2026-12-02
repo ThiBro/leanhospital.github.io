@@ -15,6 +15,8 @@ ai_disclosure:
   image: screenshot
 permalink: /de/standardarbeit-pflege/
 translation_url: /en/standard-work-nursing/
+live_app:
+  url: https://templates.peakboard.rocks/LeanHospital-Stationsstandard-Board/index
 downloads:
   - url: /assets/pbmx/stationsstandard-board.pbmx
     name: stationsstandard-board.pbmx

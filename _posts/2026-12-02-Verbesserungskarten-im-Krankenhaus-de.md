@@ -15,6 +15,8 @@ ai_disclosure:
   image: screenshot
 permalink: /de/verbesserungskarte/
 translation_url: /en/improvement-cards/
+live_app:
+  url: https://templates.peakboard.rocks/LeanHospital-Verbesserungskarten/index
 downloads:
   - url: /assets/pbmx/verbesserungskarten-board.pbmx
     name: verbesserungskarten-board.pbmx

@@ -15,6 +15,8 @@ ai_disclosure:
   image: screenshot
 permalink: /en/clinical-operations-framework/
 translation_url: /de/clinical-operations-framework/
+live_app:
+  url: https://templates.peakboard.rocks/LeanHospital-Clinical-Operations-Framework-Cockpit/index
 downloads:
   - url: /assets/pbmx/clinical-operations-framework-cockpit.pbmx
     name: clinical-operations-framework-cockpit.pbmx

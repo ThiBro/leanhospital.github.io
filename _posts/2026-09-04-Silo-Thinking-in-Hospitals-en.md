@@ -15,6 +15,8 @@ ai_disclosure:
   image: screenshot
 permalink: /en/silo-thinking-hospital/
 translation_url: /de/silodenken-krankenhaus/
+live_app:
+  url: https://templates.peakboard.rocks/LeanHospital-Schnittstellen-Board/index
 downloads:
   - url: /assets/pbmx/schnittstellen-board.pbmx
     name: schnittstellen-board.pbmx

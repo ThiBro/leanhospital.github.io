@@ -15,6 +15,8 @@ ai_disclosure:
   image: screenshot
 permalink: /de/clinical-operations-krankenhaus/
 translation_url: /en/clinical-operations-hospital/
+live_app:
+  url: https://templates.peakboard.rocks/LeanHospital-Clinical-Operations-Cockpit/index
 downloads:
   - url: /assets/pbmx/clinical-operations-cockpit.pbmx
     name: clinical-operations-cockpit.pbmx

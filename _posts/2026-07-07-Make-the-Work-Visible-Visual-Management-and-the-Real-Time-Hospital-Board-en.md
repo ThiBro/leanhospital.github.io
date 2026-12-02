@@ -12,6 +12,8 @@ ai_disclosure:
   image: screenshot
 permalink: /en/make-the-work-visible-visual-management-and-the-real-time-hospital-board/
 translation_url: /de/die-arbeit-sichtbar-machen-visuelles-management-im-krankenhaus/
+live_app:
+  url: https://templates.peakboard.rocks/LeanHospital-Ward-Status-Board/index
 downloads:
   - url: /assets/pbmx/ward-status-board.pbmx
     name: ward-status-board.pbmx
