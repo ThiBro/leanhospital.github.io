@@ -15,6 +15,8 @@ ai_disclosure:
   image: screenshot
 permalink: /en/hospital-reporting-obligations/
 translation_url: /de/berichtspflichten-krankenhaus/
+live_app:
+  url: https://templates.peakboard.rocks/Team-Huddle-Board-Klinikum/index
 downloads:
   - url: /assets/pbmx/team-huddle-board-klinikum.pbmx
     name: team-huddle-board-klinikum.pbmx

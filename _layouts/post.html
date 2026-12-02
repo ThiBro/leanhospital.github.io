@@ -13,7 +13,7 @@ layout: base
 {%- comment -%}
   Live-Anwendung: steht im Front Matter `live_app: { url: https://templates.peakboard.rocks/<Slug>/index }`,
   zeigt der Artikel oben rechts "Anwendung live öffnen" (Peakboard LINK ueber das Templates-Portal).
-  Nur setzen, wenn die Anwendung im Portal-Viewer mit eigenen Daten laeuft - keine Peakboard Hub Listen.
+  Nur setzen, wenn die Anwendung im Portal-Viewer live geprueft mit Daten laeuft (Daten kommen erst nach ~2-3 s).
   Ohne `live_app` rendert der Artikel unveraendert.
 {%- endcomment -%}
 {%- assign _live_app_url = page.live_app.url | strip -%}
