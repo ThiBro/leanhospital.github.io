@@ -10,11 +10,12 @@ Kanonische, stets aktuelle Quelle ist die Sitemap: https://lean-hospital.de/site
 
 <!-- AUTOGEN:START — content between the AUTOGEN markers is regenerated from sitemap.xml; do not edit by hand -->
 
-### All blog posts (26)
+### All blog posts (28)
 
 #### Deutsch
 
 - 2026-12-02 — verbesserungskarte: https://lean-hospital.de/de/verbesserungskarte/
+- 2026-12-02 — digitalisierungsprojekte scheitern: https://lean-hospital.de/de/digitalisierungsprojekte-scheitern/
 - 2026-09-04 — clinical operations framework: https://lean-hospital.de/de/clinical-operations-framework/
 - 2026-09-04 — clinical operations krankenhaus: https://lean-hospital.de/de/clinical-operations-krankenhaus/
 - 2026-09-04 — silodenken krankenhaus: https://lean-hospital.de/de/silodenken-krankenhaus/
@@ -31,6 +32,7 @@ Kanonische, stets aktuelle Quelle ist die Sitemap: https://lean-hospital.de/site
 #### English
 
 - 2026-12-02 — improvement cards: https://lean-hospital.de/en/improvement-cards/
+- 2026-12-02 — why digital projects fail: https://lean-hospital.de/en/why-digital-projects-fail/
 - 2026-09-04 — clinical operations framework: https://lean-hospital.de/en/clinical-operations-framework/
 - 2026-09-04 — clinical operations hospital: https://lean-hospital.de/en/clinical-operations-hospital/
 - 2026-09-04 — silo thinking hospital: https://lean-hospital.de/en/silo-thinking-hospital/
