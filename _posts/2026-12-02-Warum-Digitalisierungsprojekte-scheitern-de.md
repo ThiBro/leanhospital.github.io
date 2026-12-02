@@ -138,7 +138,7 @@ Ein Sponsor unterscheidet sich von einer Projektleitung durch die Art der Entsch
 
 1. Project Management Institute. *Pulse of the Profession 2018: Success in Disruptive Times.* PMI, 2018. <https://www.pmi.org/-/media/pmi/documents/public/pdf/learning/thought-leadership/pulse/pulse-of-the-profession-2018.pdf>
 2. Prosci. "Best Practices in Change Management." Prosci, abgerufen am 02.12.2026. <https://www.prosci.com/resources/articles/change-management-best-practices>
-3. Boston Consulting Group. "Companies Can Flip the Odds of Success in Digital Transformations from 30% to 80%." Pressemitteilung, 29.10.2020. <https://www.bcg.com/press/29october2020-companies-can-flip-the-odds-of-success-in-digital-transformations-from-30-to-80>
+3. Forth, P., Reichert, T., de Laubier, R., Chakraborty, S. "Flipping the Odds of Digital Transformation Success." Boston Consulting Group, 29.10.2020. <https://www.bcg.com/publications/2020/increasing-odds-of-success-in-digital-transformation>
 4. Wachter RM et al. "Making IT Work: Harnessing the Power of Health Information Technology to Improve Care in England." Department of Health, 07.09.2016. <https://www.gov.uk/government/publications/using-information-technology-to-improve-the-nhs>
 5. Greenhalgh T, Wherton J, Papoutsi C, et al. "Beyond Adoption: A New Framework for Theorizing and Evaluating Nonadoption, Abandonment, and Challenges to the Scale-Up, Spread, and Sustainability of Health and Care Technologies." *Journal of Medical Internet Research*, 2017;19(11):e367. <https://pmc.ncbi.nlm.nih.gov/articles/PMC5688245/>
 6. Kotter JP. "Leading Change: Why Transformation Efforts Fail." *Harvard Business Review*, 1995. <https://hbr.org/1995/03/leading-change-why-transformation-efforts-fail-2>
