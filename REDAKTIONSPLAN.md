@@ -309,6 +309,43 @@ Innerhalb P1 zuerst #14 Entlassmanagement (1.300 SV, größte Einzelchance) und 
     (Ruby/Bundler nicht installiert) — Messungen am Quelltext, Titel/H1/FAQPage/Bilder an der
     veröffentlichten Seite geprüft.
   - **Offen:** Beim Schreiben von #3, #10 und #21 hierher verlinken.
+- ✅ **Warum Digitalisierungsprojekte scheitern** — `/de/digitalisierungsprojekte-scheitern/` · EN:
+  `/en/why-digital-projects-fail/` (02.12.2026, Auftragsartikel außerhalb des Plans, nach SCHREIBANWEISUNG
+  geschrieben; Konzept aus Lauf 4076, umgesetzt in Lauf 4079)
+  - **Fokuskeyword:** digitalisierungsprojekte scheitern · **Sekundär:** projektsponsor,
+    management-commitment, führungsverantwortung, verbesserungsprojekte krankenhaus, rollenklärung.
+    EN: why digital projects fail. Kein Suchvolumen erhoben (nicht in der Sistrix-Analyse).
+  - **Rolle:** Spoke (1.585 W DE / 1.779 W EN, gezählt am Markdown-Body ohne Front Matter und ohne die
+    Quellenliste). **Meta Title:** „Warum Digitalisierungsprojekte scheitern | Lean Hospital" (56 Z.) /
+    „Why Digital Projects Fail in Hospitals | Lean Hospital" (54 Z.). **Meta Description:** 146 / 140 Z.
+    **Interne Links:** → Pillar #1, → Silodenken im Krankenhaus, → Clinical Operations Framework,
+    → Visuelles Management. **CTA:** kein Produkt-CTA (Führungsthema), LinkedIn über die Autorenbox.
+  - **Abweichung:** Erster H2 lautet „Was bedeutet es, wenn Digitalisierungsprojekte scheitern?" statt
+    „Was ist …?", weil das Fokuskeyword eine Verbphrase ist; die 40–60-Wort-Definition steht trotzdem
+    answer-first im ersten Absatz.
+  - **Quellen und Zahlen (am 02.12.2026 gegen die Primärquelle geprüft):** PMI Pulse of the Profession 2018
+    (PDF S. 6: 26 % nennen unzureichende Sponsor-Unterstützung als Hauptursache, 41 % Underperformer vs.
+    17 % Champions, sechstes Jahr in Folge Treiber Nr. 1; 5.402 Befragte). Prosci Best Practices (Top-Faktor
+    seit 1998; 79 % vs. 27 % Zielerreichung; 12 Studien, > 10.800 Antworten). BCG-Pressemitteilung
+    29.10.2020 (30 % → 80 % mit sechs Faktoren; 825 Führungskräfte, 70 Unternehmen; genannt wird nur der
+    belegte Faktor „Management stellt die fähigsten Leute frei"). Wachter-Review „Making IT Work"
+    (07.09.2016, zehn Empfehlungen, CCIO mit Berichtslinie an den Vorstand). Greenhalgh et al., NASSS,
+    JMIR 2017 (sieben Domänen, darunter die Organisation). Kotter, HBR 1995 (Fehler 2: guiding coalition).
+    DigitalRadar-Zwischenbericht 2025 (DR-Score 42,4 von 100, zweite Erhebung 2024, 1.592 Häuser).
+  - **Richtwerte statt Studiendaten:** Die Zeitangaben der Rollentabelle (15 Min./Monat für den Sponsor
+    usw.) und die sechs Warnzeichen sind Vorschläge des Artikels und im Text beider Sprachen so benannt.
+    Das Bettenboard-Beispiel der Notaufnahme ist ausdrücklich als erfunden gekennzeichnet.
+  - **Abgrenzung zu #7 (change management krankenhaus):** #7 bleibt Kultur und Veränderungsmodelle; Kotter
+    erscheint hier in genau einem Satz. **Zu #8 (lean leadership):** #8 bleibt das Führungsverhalten im
+    Alltag. **Zu #24 (digitalisierung krankenhaus):** #24 bleibt Stand und IT-Hürden; DigitalRadar nur als
+    Einordnung. **Zu #29 (strategieumsetzung):** #29 bleibt die Strategiekaskade. Hier steht die
+    Governance EINES Projekts (Rollen, Warnzeichen) und das Vorgehen des Teams.
+  - **Bild:** Titelbild `assets/img/posts/digitalisierungsprojekte-scheitern.png` (1536×1024) ist eine von
+    Claude Opus 5.5 als SVG gezeichnete Illustration im Stil von `IMAGE_PROMPT_GUIDE.md` (Team trägt ein
+    Board die Stufen hinauf, oben ein leerer Stuhl im Lichtkegel). `gpt-image-1` war auf dieser Maschine
+    nicht verfügbar (kein API-Schlüssel unter `%LOCALAPPDATA%\PBMXCreator`). `ai_disclosure.image:
+    ai-generated` mit `image_model: Claude Opus 5.5 (SVG-Vektorgrafik)`. Keine Inline-Bilder.
+  - **Offen:** Bei #7, #8 und #24 hierher verlinken; optional das Titelbild mit `gpt-image-1` neu erzeugen.
 - Warum Überfüllung der Notaufnahme ein Sicherheitsproblem ist — `/de/warum-ueberfuellung-der-notaufnahme-ein-sicherheitsproblem-ist/`
 - Die OP-Sicherheitscheckliste: Was die Evidenz wirklich zeigt — `/de/die-op-sicherheitscheckliste-was-die-evidenz-wirklich-zeigt/`
 - Die Fünf-Punkt-Checkliste, die Infektionen auf null brachte — `/de/die-fuenf-punkt-checkliste-die-infektionen-auf-null-brachte/`
