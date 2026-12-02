@@ -36,6 +36,8 @@ post:
   read: "Lesezeit"
   copy_link: "Link kopieren"
   copy_link_alert: "Link in die Zwischenablage kopiert!"
+  live_app: "Anwendung live öffnen"
+  live_app_title: "Läuft im Browser über Peakboard LINK – keine Installation"
   resources: "Ressourcen"
   downloads: "Downloads"
   keep_reading: "Weiterlesen"

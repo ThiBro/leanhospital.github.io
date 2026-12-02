@@ -10,6 +10,14 @@ layout: base
 {%- endcomment -%}
 {%- include ai-disclosure-vars.html -%}
 
+{%- comment -%}
+  Live-Anwendung: steht im Front Matter `live_app: { url: https://templates.peakboard.rocks/<Slug>/index }`,
+  zeigt der Artikel oben rechts "Anwendung live öffnen" (Peakboard LINK ueber das Templates-Portal).
+  Nur setzen, wenn die Anwendung im Portal-Viewer mit eigenen Daten laeuft - keine Peakboard Hub Listen.
+  Ohne `live_app` rendert der Artikel unveraendert.
+{%- endcomment -%}
+{%- assign _live_app_url = page.live_app.url | strip -%}
+
 {%- assign hero_image = page.image_header | default: page.image -%}
 
 {%- comment -%}
@@ -156,6 +164,12 @@ layout: base
                         {% endif %}
                     </div>
                     <div class="flex items-center gap-3">
+                        {% if _live_app_url != "" %}
+                        <a id="post-live-app" href="{{ _live_app_url }}" target="_blank" rel="noopener"
+                           class="post-live-app post-live-app--desktop" title="{{ t.post.live_app_title }}">
+                            {% include live-app-button-content.html label=t.post.live_app %}
+                        </a>
+                        {% endif %}
                         <button onclick="copyPageUrl()"
                                 class="inline-flex items-center justify-center w-9 h-9 border border-gray-200 dark:border-gray-800 text-gray-600 dark:text-gray-300 hover:text-accent-cyan hover:border-accent-cyan/60 transition-colors"
                                 title="{{ t.post.copy_link }}"
@@ -164,6 +178,28 @@ layout: base
                         </button>
                     </div>
                 </div>
+                {% if _live_app_url != "" %}
+                <a id="post-live-app-mobile" href="{{ _live_app_url }}" target="_blank" rel="noopener"
+                   class="post-live-app post-live-app--mobile" title="{{ t.post.live_app_title }}">
+                    {% include live-app-button-content.html label=t.post.live_app %}
+                </a>
+                <style>
+                  /* "Anwendung live öffnen": the only filled button in the meta bar, primary blue.
+                     Scoped here (not Tailwind) because assets/css/main.css is a prebuilt, checked-in file. */
+                  .post-live-app { display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+                    height: 36px; padding: 0 14px; background-color: #0E6BA8; color: #fff; text-decoration: none;
+                    font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .1em; white-space: nowrap;
+                    box-shadow: 0 0 0 3px rgba(14,107,168,.18); transition: background-color .15s ease; }
+                  .post-live-app:hover, .post-live-app:focus-visible { background-color: #12A594; color: #fff; }
+                  .post-live-app:focus-visible { outline: 2px solid #0E6BA8; outline-offset: 2px; }
+                  .post-live-app svg { flex: none; }
+                  .post-live-app--mobile { display: none; width: 100%; margin-top: 16px; }
+                  @media (max-width: 639px) {
+                    .post-live-app--desktop { display: none; }
+                    .post-live-app--mobile { display: flex; }
+                  }
+                </style>
+                {% endif %}
             </div>
 
             <div class="grid grid-cols-1 lg:grid-cols-10 gap-x-8">

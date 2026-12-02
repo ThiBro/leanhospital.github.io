@@ -36,6 +36,8 @@ post:
   read: "read"
   copy_link: "Copy link"
   copy_link_alert: "Link copied to clipboard!"
+  live_app: "Open application live"
+  live_app_title: "Runs in the browser via Peakboard LINK – no installation"
   resources: "Resources"
   downloads: "Downloads"
   keep_reading: "Keep Reading"
