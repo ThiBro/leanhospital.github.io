@@ -95,11 +95,11 @@ Das Beispiel dieses Artikels ist mit Peakboard gebaut. Peakboard ist eine Low-Co
 
 Weil ein Board eine Lage beschreibt und ein Mensch sie bewertet. Die dritte Bildschirmseite zeigt beides nebeneinander: links die Aufgaben der Frühschicht mit Name, Zeitfenster und Hilfsmittel, unten der Vermerk zur Reanimation um 09:12, bei der die Schichtleitung Materialrunde und Aufnahmegespräche verschoben hat.
 
-![Bildschirmseite "Zuständigkeit und Abweichung": Kennzahlen zu besetzten Zuständigkeiten, Rückfragen an die Schichtleitung, Zeit am Patientenbett und Abweichungen, links eine Tabelle der Aufgaben mit Zuständigkeit, Zeitfenster und Hilfsmittel, darunter ein Hinweiskasten zur Reanimation um 09:12, rechts ein Säulendiagramm der Unterbrechungen je Ursache](/assets/img/posts/standardarbeit-pflege-zustaendigkeit.webp)
-
 Das ist der entscheidende Moment im Beispiel. Der Standard wurde ausgesetzt, die Entscheidung fiel bei einem Menschen, und um 10:05 stand sie im Tagesstandard. Ein System, das eine solche Verschiebung selbst entscheidet, würde am Kern der Sache vorbeigehen: Der Notfall ist genau die Situation, für die Erfahrung und Urteilsvermögen da sind.
 
 Die Arbeitsteilung ist damit klar beschreibbar. Die Maschine erinnert, zählt, meldet und protokolliert, weil sie nichts vergisst. Der Mensch gewichtet, entscheidet und begründet, weil er den Einzelfall sieht. Das Säulendiagramm auf derselben Seite zeigt die Grenze: Vier der fünf häufigsten Unterbrechungen beantwortet der Standard, die fünfte braucht ein Gespräch.
+
+![Bildschirmseite "Zuständigkeit und Abweichung": Kennzahlen zu besetzten Zuständigkeiten, Rückfragen an die Schichtleitung, Zeit am Patientenbett und Abweichungen, links eine Tabelle der Aufgaben mit Zuständigkeit, Zeitfenster und Hilfsmittel, darunter ein Hinweiskasten zur Reanimation um 09:12, rechts ein Säulendiagramm der Unterbrechungen je Ursache](/assets/img/posts/standardarbeit-pflege-zustaendigkeit.webp)
 
 ## Was ein Stationsboard nicht leistet
 

@@ -109,6 +109,10 @@ Both studies concern safety reports; the transfer to improvement ideas is plausi
 
 A history answers three questions submitters would otherwise ask in the corridor: Where is my card? Who is looking after it? What has happened so far?
 
+![Detail view of VK-0402: phase tracker with "checking effect" highlighted, the dated history and the box "at a glance"](/assets/img/posts/verbesserungskarten-verlauf.webp)
+
+The detail view answers "Where is my card?": the phase tracker shows the current phase and its days, the history every step with date, time and person. "Backlog: Problem & Zielbild" opens the backlog and from there the 5-Why cycle.
+
 ## Analogue or digital: what does a touchscreen at the nurses' station add?
 
 A pinboard of paper cards suffices at first but records a card's history poorly. A digital board records every step and shows it to everyone passing. Why visibility changes teamwork is covered in the piece on [visual management](/en/make-the-work-visible-visual-management-and-the-real-time-hospital-board/).
@@ -116,10 +120,6 @@ A pinboard of paper cards suffices at first but records a card's history poorly.
 For this article, the application "Verbesserungskarten Station 4B" was built with Peakboard for a large 1920 × 1080 touchscreen. Peakboard is a low-code platform for real-time dashboards from industry (manufacturing and logistics), whose boards work just as well for wards, emergency departments and operating areas.
 
 The image above shows the overview: five phase columns and four metrics, such as the days to first feedback and, in red, cards without feedback for over five days. All values are invented sample data.
-
-![Detail view of VK-0402: phase tracker with "checking effect" highlighted, the dated history and the box "at a glance"](/assets/img/posts/verbesserungskarten-verlauf.webp)
-
-The detail view answers "Where is my card?": the phase tracker shows the current phase and its days, the history every step with date, time and person. "Backlog: Problem & Zielbild" opens the backlog and from there the 5-Why cycle.
 
 ## How do you submit a card at the touchscreen?
 

@@ -92,11 +92,11 @@ The example here is built with Peakboard. Peakboard is a low-code platform for r
 
 Because a board describes a situation and a person judges it. The third screen shows both: on the left the tasks of the early shift with name, time window and aid, at the bottom the note about the resuscitation at 09:12, where the shift lead moved the supply round and the admission interviews.
 
-![Screen "Zuständigkeit und Abweichung": metrics for staffed responsibilities, queries to the shift lead, bedside time and deviations, on the left a table of tasks with owner, time window and aid, below it a note about the resuscitation at 09:12, on the right a column chart of interruptions by cause](/assets/img/posts/standardarbeit-pflege-zustaendigkeit.webp)
-
 That is the decisive moment. The standard was suspended, a person made the call, and by 10:05 it stood in the daily standard. A system deciding such a shift on its own would miss the point: an emergency is precisely what experience and judgement exist for.
 
 The division of labour is therefore describable. The machine reminds, counts and records, because it forgets nothing. The person weighs, decides and explains, because they see the individual case. The column chart on the same screen marks the boundary: the standard answers four of the five most frequent interruptions, and the fifth needs a conversation.
+
+![Screen "Zuständigkeit und Abweichung": metrics for staffed responsibilities, queries to the shift lead, bedside time and deviations, on the left a table of tasks with owner, time window and aid, below it a note about the resuscitation at 09:12, on the right a column chart of interruptions by cause](/assets/img/posts/standardarbeit-pflege-zustaendigkeit.webp)
 
 ## What a ward board does not deliver
 

@@ -112,6 +112,10 @@ Beide Studien betreffen Sicherheitsbedenken und Meldungen. Die Übertragung auf 
 
 Ein Verlauf beantwortet drei Fragen, die Einreichende sonst im Flur stellen müssten: Wo ist meine Karte? Wer kümmert sich? Was ist schon passiert?
 
+![Detailansicht von VK-0402: Phasenbalken mit hervorgehobener Phase "Wirksamkeit prüfen", der datierte Verlauf und der Kasten "Auf einen Blick"](/assets/img/posts/verbesserungskarten-verlauf.webp)
+
+Die Detailansicht beantwortet die Frage "Wo ist meine Karte?". Der Phasenbalken zeigt die aktuelle Phase und die Tage darin, der Verlauf jeden Schritt mit Datum, Uhrzeit und Person. "Backlog: Problem & Zielbild" führt zum Backlog und von dort in den 5-Why-Zyklus.
+
 ## Analog oder digital: Was leistet ein Touchscreen am Stützpunkt?
 
 Eine Pinnwand mit Papierkarten reicht für den Anfang, den Verlauf einer Karte hält sie aber schlecht fest. Ein digitales Board schreibt jeden Schritt automatisch mit und zeigt ihn allen, die vorbeigehen. Warum Sichtbarkeit Teamarbeit verändert, beschreibt der Beitrag zum [visuellen Management](/de/die-arbeit-sichtbar-machen-visuelles-management-im-krankenhaus/).
@@ -119,10 +123,6 @@ Eine Pinnwand mit Papierkarten reicht für den Anfang, den Verlauf einer Karte h
 Für diesen Artikel ist mit Peakboard die Anwendung "Verbesserungskarten Station 4B" entstanden, gebaut für einen großen Touchscreen mit 1920 × 1080 Pixeln. Peakboard ist eine Low-Code-Plattform für Echtzeit-Dashboards aus der Industrie (Produktion und Logistik), deren Boards sich genauso für Stationen, Notaufnahmen und OP-Bereiche einsetzen lassen.
 
 Das Bild oben zeigt die Übersicht: fünf Spalten entlang der Phasen und vier Kennzahlen, etwa die Tage bis zur ersten Rückmeldung und, rot markiert, Karten ohne Rückmeldung seit mehr als fünf Tagen. Alle Werte auf dem Board sind erfundene Beispieldaten.
-
-![Detailansicht von VK-0402: Phasenbalken mit hervorgehobener Phase "Wirksamkeit prüfen", der datierte Verlauf und der Kasten "Auf einen Blick"](/assets/img/posts/verbesserungskarten-verlauf.webp)
-
-Die Detailansicht beantwortet die Frage "Wo ist meine Karte?". Der Phasenbalken zeigt die aktuelle Phase und die Tage darin, der Verlauf jeden Schritt mit Datum, Uhrzeit und Person. "Backlog: Problem & Zielbild" führt zum Backlog und von dort in den 5-Why-Zyklus.
 
 ## Wie reicht man eine Karte am Touchscreen ein?
 
