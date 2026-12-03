@@ -312,6 +312,11 @@ Innerhalb P1 zuerst #14 Entlassmanagement (1.300 SV, größte Einzelchance) und 
     bevor es handelt?" beschreibt den Zyklus; Bild `verbesserungskarten-5-why.webp` ersetzt
     `verbesserungskarten-backlog.webp`. Die Vorlage wird nur genannt, nicht verlinkt (kein sichtbarer Link auf
     `templates.peakboard.com`).
+  - **Live-Demo (`live_app`, Button „Anwendung live öffnen"):** `templates.peakboard.rocks/LeanHospital-Verbesserungskarten/index`
+    ist ein eigener Upload im Templates-Portal (`/manage`, Besitzer Martin) und wird NICHT aus diesem Repo
+    gezogen. Jede neue Fassung von `verbesserungskarten-board.pbmx` muss dort zusätzlich ersetzt werden
+    (Generator-Schritt `deploy-portal.mjs`), sonst zeigt die Live-Demo einen alten Stand. Bis 03.12.2026
+    lief dort noch die erste, dunkle Fassung ohne Backlog und 5-Why; seit 03.12.2026 die aktuelle.
   - **Bilder:** echte Screenshots der Anwendung, deshalb `image_full: true` + `bg_alternative: true` und
     `ai_disclosure.image: screenshot`. Hero: `assets/img/posts/verbesserungskarten.png` (Übersicht, DE).
     Inline: `verbesserungskarten-verlauf.webp` (Kartendetail VK-0402 mit Verlauf, DE),
