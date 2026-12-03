@@ -57,16 +57,33 @@ layout: base
 <!-- Hero -->
 <section class="mb-10">
     {% if hero_image and page.image_full %}
-    <!-- Full-screenshot hero: the whole image stays visible, nothing is cropped or covered -->
-    <div class="relative w-full bg-gray-100 dark:bg-black">
-        <img src="{{ hero_image | relative_url }}" alt="{{ page.title | escape }}" fetchpriority="high" width="1920" height="1080" class="block w-full h-auto"
-             data-ai-generated="{{ _ai_image_is_ai }}"{% if _ai_src_type != '' %} data-digital-source-type="{{ _ai_src_type }}"{% endif %}>
-        {% include ai-image-badge.html %}
-    </div>
-
-    <div class="mx-auto w-full max-w-7xl px-6 lg:px-8 pt-8">
-        <div class="bg-white dark:bg-blackground p-6 md:p-8 rounded-xl" style="border: 1px solid #E2E8F0;">
-            {{ hero_heading }}
+    {%- comment -%}
+      Split hero for articles with their own application: title card left, the COMPLETE screenshot
+      right at half the page width (no crop, no height clamp, nothing on top of it), so title, teaser,
+      "Anwendung live öffnen" and the TL;DR stay on the first screen. Below 1024 px the two stack,
+      title card first. A click on the screenshot opens it full size in #post-lightbox.
+      Scoped CSS instead of Tailwind classes: assets/css/main.css is a prebuilt, checked-in file.
+    {%- endcomment -%}
+    <style>
+      .post-split-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 24px; align-items: center; }
+      .post-split-hero__figure { position: relative; margin: 0; }
+      .post-split-hero__figure img { display: block; width: 100%; height: auto; border-radius: 12px;
+        border: 1px solid #E2E8F0; box-shadow: 0 10px 30px rgba(15, 23, 42, .12); }
+      @media (min-width: 1024px) {
+        .post-split-hero__grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; }
+        .post-split-hero__card h1 { font-size: 2.25rem; line-height: 2.5rem; }
+      }
+    </style>
+    <div class="post-split-hero mx-auto w-full max-w-7xl px-6 lg:px-8 pt-8">
+        <div class="post-split-hero__grid">
+            <div class="post-split-hero__card bg-white dark:bg-blackground p-6 md:p-8 rounded-xl" style="border: 1px solid #E2E8F0;">
+                {{ hero_heading }}
+            </div>
+            <figure id="post-hero-screenshot" class="post-split-hero__figure">
+                <img src="{{ hero_image | relative_url }}" alt="{{ page.title | escape }}" fetchpriority="high" width="1920" height="1080" data-zoomable
+                     data-ai-generated="{{ _ai_image_is_ai }}"{% if _ai_src_type != '' %} data-digital-source-type="{{ _ai_src_type }}"{% endif %}>
+                {% include ai-image-badge.html %}
+            </figure>
         </div>
     </div>
     {% elsif hero_image %}
@@ -335,13 +352,101 @@ layout: base
     </div>
 </div>
 
+{%- comment -%}
+  Click to enlarge: every screenshot (split hero + inline images of the article) carries a
+  "Zum Vergrößern klicken" hint and opens full size in this dialog. Esc, the × button or a click
+  outside the image closes it. Test hooks: #post-lightbox, #post-lightbox-close, [data-zoomable].
+{%- endcomment -%}
+<style>
+  .post-zoom { position: relative; display: block; cursor: zoom-in; }
+  .post-zoom > img { display: block; }
+  .post-zoom:focus-visible { outline: 2px solid #0E6BA8; outline-offset: 4px; border-radius: 12px; }
+  .post-zoom-hint { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px;
+    padding: 7px 10px; border-radius: 999px; background: rgba(17, 24, 39, .78); color: #fff;
+    font-size: 12px; font-weight: 600; line-height: 1; pointer-events: none; white-space: nowrap; }
+  #article-content .post-zoom { margin: 0; }
+  #article-content .post-zoom > img { margin: 0; width: 100%; height: auto; border-radius: 12px; border: 1px solid #E2E8F0; }
+  #post-lightbox { width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 56px 24px 24px;
+    border: 0; background: transparent; overflow: hidden; }
+  #post-lightbox[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+  #post-lightbox::backdrop { background: rgba(15, 23, 42, .88); }
+  #post-lightbox-img { display: block; max-width: 100%; max-height: calc(100vh - 140px); width: auto; height: auto;
+    border-radius: 8px; background: #fff; box-shadow: 0 20px 50px rgba(0, 0, 0, .45); cursor: default; }
+  #post-lightbox-caption { margin: 0; max-width: 960px; color: #fff; font-size: 14px; text-align: center; cursor: default; }
+  #post-lightbox-caption span { color: rgba(255, 255, 255, .65); }
+  #post-lightbox-close { position: fixed; top: 14px; right: 18px; width: 40px; height: 40px; border-radius: 50%; border: 0;
+    background: #fff; color: #111827; font-size: 26px; line-height: 40px; text-align: center; cursor: pointer; }
+  #post-lightbox-close:hover, #post-lightbox-close:focus-visible { background: #12A594; color: #fff; }
+</style>
+<dialog id="post-lightbox" aria-label="{{ t.post.zoom_hint }}">
+    <button id="post-lightbox-close" type="button" aria-label="{{ t.post.lightbox_close }}" title="{{ t.post.lightbox_close }}">&times;</button>
+    <img id="post-lightbox-img" src="" alt="">
+    <p id="post-lightbox-caption"><span id="post-lightbox-caption-text"></span> <span>· {{ t.post.lightbox_hint }}</span></p>
+</dialog>
+
 <script>
-    var imgs = document.getElementById("article-content").getElementsByTagName("img");
-    for (var i = 0; i < imgs.length; i++) {
-        imgs[i].setAttribute("onclick", "showImg(this)");
-        imgs[i].classList.add("cursor-pointer", "hover:brightness-80");
-    }
-    function showImg(img) { SimpleLightbox.open({ items: [img.getAttribute("src")] }); }
+    (function () {
+        var hint = {{ t.post.zoom_hint | jsonify }};
+        var box = document.getElementById("post-lightbox");
+        var boxImg = document.getElementById("post-lightbox-img");
+        var boxCaption = document.getElementById("post-lightbox-caption-text");
+        var content = document.getElementById("article-content");
+        var zoomables = [];
+
+        var hero = document.querySelector("#post-hero-screenshot img");
+        if (hero) zoomables.push(hero);
+        Array.prototype.forEach.call(content.getElementsByTagName("img"), function (img) {
+            if (img.closest(".not-prose, aside")) return;   // author box, AI disclosure: no screenshots
+            img.setAttribute("data-zoomable", "");
+            zoomables.push(img);
+        });
+
+        // Caption: the italic line under an inline screenshot (*…*), otherwise the alt text.
+        function captionOf(img) {
+            var block = img.closest("p") || img.parentElement;
+            var next = block && block.nextElementSibling;
+            if (next && next.tagName === "P" && next.children.length === 1 && next.firstElementChild.tagName === "EM"
+                && next.textContent.trim() === next.firstElementChild.textContent.trim()) {
+                return next.textContent.trim();
+            }
+            return img.getAttribute("alt") || "";
+        }
+
+        function open(img) {
+            boxImg.src = img.currentSrc || img.src;
+            boxImg.alt = img.getAttribute("alt") || "";
+            boxCaption.textContent = captionOf(img);
+            if (typeof box.showModal === "function") { box.showModal(); } else { window.open(boxImg.src, "_blank"); }
+        }
+
+        zoomables.forEach(function (img) {
+            var wrap = document.createElement("span");
+            wrap.className = "post-zoom";
+            wrap.setAttribute("role", "button");
+            wrap.setAttribute("tabindex", "0");
+            wrap.setAttribute("title", hint);
+            img.parentNode.insertBefore(wrap, img);
+            wrap.appendChild(img);
+            var pill = document.createElement("span");
+            pill.className = "post-zoom-hint";
+            pill.setAttribute("aria-hidden", "true");
+            pill.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>';
+            pill.appendChild(document.createTextNode(hint));
+            wrap.appendChild(pill);
+            wrap.addEventListener("click", function (e) {
+                if (e.target.closest("a")) return;   // e.g. the AI badge on a generated hero
+                open(img);
+            });
+            wrap.addEventListener("keydown", function (e) {
+                if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(img); }
+            });
+        });
+
+        document.getElementById("post-lightbox-close").addEventListener("click", function () { box.close(); });
+        // A click anywhere except on the image itself (backdrop, padding, caption) closes; Esc is native to <dialog>.
+        box.addEventListener("click", function (e) { if (e.target !== boxImg) box.close(); });
+        box.addEventListener("close", function () { boxImg.src = ""; });
+    })();
 
     // Reading progress functionality
     const progressBar = document.getElementById('reading-progress');
