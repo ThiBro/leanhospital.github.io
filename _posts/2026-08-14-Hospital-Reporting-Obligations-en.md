@@ -96,6 +96,10 @@ Three reasons, none of which shrinks by working harder.
 
 **The cadence does not match.** The facts are created per shift, the submissions are due per quarter and per year. Whatever goes uncaptured has to be reconstructed later from rosters, records and memory.
 
+![Daily confirmation in the digital huddle board: tapping a day circle opens a window with the date, a tick for met, a cross for missed, a note field and the buttons Schließen and Speichern](/assets/img/posts/huddle-board-klinikum-tagesbestaetigung.webp)
+
+*Captured while the shift is still running: tapping the day circle opens the confirmation — tick for met, cross for missed, with an optional note.*
+
 **The sources sit apart.** Case data lives in the hospital information system, staffing in the roster, results in the lab system, infections in hygiene surveillance. Each report joins a different subset, and each manual join is an opportunity to define "occupancy" differently than last quarter.
 
 **Hand-made copies drift, and this one is measured.** In June 2024 the Deutsches Krankenhausinstitut surveyed 412 hospitals about the newly launched Bundes-Klinik-Atlas: "79 % der Allgemeinkrankenhäuser in Deutschland haben fehlerhafte Informationen zu ihrem Krankenhaus im Bundes-Klinik-Atlas identifiziert" - wrong or missing departments, emergency-care levels, case, bed and nursing-staff numbers. That is a survey of perceived errors rather than an audit, and part of the fault may sit in the atlas itself. As a statement about the chain from ward to directory it stays uncomfortable.

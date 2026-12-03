@@ -96,6 +96,10 @@ Drei Gründe, die mit mehr Anstrengung kleiner werden.
 
 **Der Takt passt nicht.** Die Fakten entstehen je Schicht, die Meldungen sind je Quartal und je Jahr fällig. Was während der Schicht nicht erfasst wird, muss später aus Dienstplänen, Akten und Erinnerung rekonstruiert werden.
 
+![Tagesbestätigung im digitalen Huddle Board: Ein Tipp auf den Tageskreis öffnet ein Fenster mit Datum, Haken für erfüllt, Kreuz für nicht erfüllt, einem Notizfeld sowie Schließen und Speichern](/assets/img/posts/huddle-board-klinikum-tagesbestaetigung.webp)
+
+*Erfassen, solange die Schicht läuft: Ein Tipp auf den Tageskreis öffnet die Bestätigung — Haken für erfüllt, Kreuz für nicht erfüllt, auf Wunsch mit einer Notiz.*
+
 **Die Quellen liegen verteilt.** Falldaten stehen im Krankenhausinformationssystem, die Besetzung im Dienstplan, Befunde im Laborsystem, Infektionen in der Hygiene-Surveillance. Jeder Bericht verbindet eine andere Teilmenge davon, und jede Verknüpfung von Hand ist eine Gelegenheit, "Belegung" anders zu definieren als im Quartal davor.
 
 **Handkopien driften, und das ist gemessen.** Im Juni 2024 befragte das Deutsche Krankenhausinstitut 412 Krankenhäuser zum kurz zuvor gestarteten Bundes-Klinik-Atlas: "79 % der Allgemeinkrankenhäuser in Deutschland haben fehlerhafte Informationen zu ihrem Krankenhaus im Bundes-Klinik-Atlas identifiziert" — falsche oder fehlende Fachabteilungen, Notfallstufen, Fall-, Betten- und Pflegepersonalzahlen. Das ist eine Befragung wahrgenommener Fehler und kein unabhängiges Audit; ein Teil davon kann im Atlas selbst liegen. Als Aussage über die Kette von der Station bis ins Verzeichnis bleibt sie unbequem.

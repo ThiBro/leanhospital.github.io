@@ -88,11 +88,11 @@ The example here is built with Peakboard. Peakboard is a low-code platform for r
 
 **Trying it needs no IT project: the Peakboard Designer is free, and the board from this article is available here on the blog.** Download [stationsstandard-board.pbmx](/assets/pbmx/stationsstandard-board.pbmx), open it in the Designer and swap the sample values for your own. It uses standard elements: metric tiles, tables with coloured rows and one chart type.
 
-![Screen "Zuständigkeit und Abweichung": metrics for staffed responsibilities, queries to the shift lead, bedside time and deviations, on the left a table of tasks with owner, time window and aid, below it a note about the resuscitation at 09:12, on the right a column chart of interruptions by cause](/assets/img/posts/standardarbeit-pflege-zustaendigkeit.webp)
-
 ## Why is only the mix of digital and human complete?
 
 Because a board describes a situation and a person judges it. The third screen shows both: on the left the tasks of the early shift with name, time window and aid, at the bottom the note about the resuscitation at 09:12, where the shift lead moved the supply round and the admission interviews.
+
+![Screen "Zuständigkeit und Abweichung": metrics for staffed responsibilities, queries to the shift lead, bedside time and deviations, on the left a table of tasks with owner, time window and aid, below it a note about the resuscitation at 09:12, on the right a column chart of interruptions by cause](/assets/img/posts/standardarbeit-pflege-zustaendigkeit.webp)
 
 That is the decisive moment. The standard was suspended, a person made the call, and by 10:05 it stood in the daily standard. A system deciding such a shift on its own would miss the point: an emergency is precisely what experience and judgement exist for.
 
