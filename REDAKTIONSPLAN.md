@@ -269,7 +269,7 @@ Innerhalb P1 zuerst #14 Entlassmanagement (1.300 SV, größte Einzelchance) und 
   Anwendung „Verbesserungskarten Station 4B" entstanden)
   - **Fokuskeyword:** verbesserungskarte · **Sekundär:** verbesserungskarten krankenhaus, ideenkarte station,
     kaizen karte. Kein Suchvolumen erhoben (nicht in der Sistrix-Analyse).
-  - **Rolle:** Spoke (1.794 W DE / 1.785 W EN nach dem Backlog-Update vom 03.12.2026, vorher 1.632 / 1.796; gemessen mit `len(body.split())` am Markdown-Body ohne Front
+  - **Rolle:** Spoke (1.794 W DE / 1.795 W EN nach dem 5-Why-Update vom 03.12.2026, davor 1.794 / 1.785 und 1.632 / 1.796; gemessen mit `len(body.split())` am Markdown-Body ohne Front
     Matter). **Meta Title:** „Verbesserungskarte: Ideen mit Verlauf | Lean Hospital" (53 Z.) /
     „Improvement Cards: Ideas with a History | Lean Hospital" (55 Z.). **Meta Description:** 149 / 139 Z.
     **Interne Links:** → Pillar #1, → Standardarbeit in der Pflege, → Visuelles Management.
@@ -295,8 +295,8 @@ Innerhalb P1 zuerst #14 Entlassmanagement (1.300 SV, größte Einzelchance) und 
   - **Abgrenzung zu #6 (visual management):** Sichtbarkeit wird nur als Argument für den Touchscreen
     genutzt und auf den Bestandspost verlinkt.
   - **Board-Vorlage:** `assets/pbmx/verbesserungskarten-board.pbmx` („Verbesserungskarten Station 4B",
-    1920×1080, Touchscreen, DE/EN/FR umschaltbar, eigene Beispieldaten ohne Server/Hub; vier
-    Bildschirmseiten — Übersicht, Kartendetail mit Verlauf, Backlog je Karte, Neue Karte) über `downloads:` und als
+    1920×1080, Touchscreen, DE/EN/FR umschaltbar, eigene Beispieldaten ohne Server/Hub; fünf
+    Bildschirmseiten — Übersicht, Kartendetail mit Verlauf, Backlog je Karte, 5-Why-Zyklus, Neue Karte) über `downloads:` und als
     Inline-Link. Kein sichtbarer Link auf `peakboard.com` oder `templates.peakboard.com`.
   - **Backlog-Update (03.12.2026, Leserfeedback):** Karte = Problem + Zielbild (Pflichtfeld auf „Neue Karte");
     je Karte ein Backlog mit genauer Problembeschreibung, 5× Warum (Ursache), Zielbild, Lösungsweg und
@@ -304,9 +304,18 @@ Innerhalb P1 zuerst #14 Entlassmanagement (1.300 SV, größte Einzelchance) und 
     5× Warum, Zielbild, Lösungsweg und Komplexität stehen. Neuer H2 „Wie denkt ein Team das Problem durch,
     bevor es handelt?" mit Bild `verbesserungskarten-backlog.webp`; 5 Why nur als Werkzeug der Karte
     eingeordnet (Toyota-Produktionssystem), die Methode Ursachenanalyse bleibt Thema eines eigenen Artikels.
+  - **5-Why-Update (03.12.2026, zweites Leserfeedback):** je Karte ein 5-Why-Zyklus nach der Peakboard-Vorlage
+    „Digitale 5-Why-Analyse" (Problem → 5× „Warum?" → Hauptursache), davor das Umfeld (Wo genau? Wann und wie
+    oft? Wen betrifft es? Was sind die Folgen?), danach der Lösungsvorschlag aus der Hauptursache. „Weiter"
+    führt Schritt für Schritt durch den Zyklus. Das Gate vor „In Umsetzung" verlangt jetzt Umfeld,
+    Hauptursache, Zielbild, Lösungsvorschlag und Komplexität. Der H2 „Wie denkt ein Team das Problem durch,
+    bevor es handelt?" beschreibt den Zyklus; Bild `verbesserungskarten-5-why.webp` ersetzt
+    `verbesserungskarten-backlog.webp`. Die Vorlage wird nur genannt, nicht verlinkt (kein sichtbarer Link auf
+    `templates.peakboard.com`).
   - **Bilder:** echte Screenshots der Anwendung, deshalb `image_full: true` + `bg_alternative: true` und
     `ai_disclosure.image: screenshot`. Hero: `assets/img/posts/verbesserungskarten.png` (Übersicht, DE).
     Inline: `verbesserungskarten-verlauf.webp` (Kartendetail VK-0402 mit Verlauf, DE),
+    `verbesserungskarten-5-why.webp` (5-Why-Zyklus VK-0402, DE),
     `verbesserungskarten-neue-karte-fr.webp` (Neue Karte auf Französisch, zeigt die Sprachumschaltung).
     Kein generiertes Motiv.
   - **Sämtliche Board-Werte sind erfundene Beispieldaten** (VK-0402, Anna K., M. Weber, Suchzeit 12 → 3 Min.)

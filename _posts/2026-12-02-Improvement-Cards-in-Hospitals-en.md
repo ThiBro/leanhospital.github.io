@@ -39,17 +39,17 @@ read_more_links:
     name: "Lean Hospital: What Lean Management Actually Delivers"
 ---
 
-**In short:** An improvement card records a problem from everyday ward work and its target state in writing and passes through five phases in the huddle, from submission to closure. In a survey of 773 doctors and nurses from six hospitals in South Australia, lack of feedback was the most frequently stated barrier to reporting an incident, with 61.8 percent of nurses agreeing. A history per card shows the submitter at any time where their idea stands. This visible feedback decides whether a ward team keeps writing cards.
+**In short:** An improvement card records a problem from everyday ward work and its target state in writing and passes through five phases in the huddle, from submission to closure; before implementation, a 5-Why cycle finds the root cause and a solution proposal. In a survey of 773 doctors and nurses from six hospitals in South Australia, lack of feedback was the most frequently stated barrier to reporting an incident, with 61.8 percent of nurses agreeing. A history per card shows the submitter where their idea stands, and this visible feedback decides whether a team keeps writing cards.
 
-Anna K., a nurse, is once again looking for an IV pole on the morning of 3 November and writes a card: "IV poles missing in the corridor in the morning." Whether it leads to change depends on what happens to the card next and whether Anna hears about it. Her card is an invented example used throughout.
+Anna K., a nurse, is once again looking for an IV pole on the morning of 3 November and writes a card: "IV poles missing in the corridor in the morning." Whether it changes anything depends on what happens next and whether Anna hears about it. Her card is an invented example used throughout.
 
 ## What is an improvement card?
 
 An improvement card is a briefly described problem or idea from everyday work that a staff member submits in writing and the team then works on. Every card carries a number, the submitter, the affected area and its current phase. It stays visible until a measure demonstrably works or a reasoned rejection is on record.
 
-Lean teams also call it a kaizen card or idea card, after the Japanese term for improvement in small steps. Continuous improvement (CI) as a method for the whole hospital is a topic of its own.
+Lean teams also call it a kaizen card or idea card. Continuous improvement (CI) as a method for the whole hospital is a topic of its own.
 
-The cards are handled in the huddle, the short daily stand-up meeting at the board. How improvement work fits into a whole hospital is covered in the overview [Lean Hospital](/en/lean-hospital/).
+The cards are handled in the huddle, the short daily stand-up meeting at the board. How improvement work fits into a whole hospital is covered in [Lean Hospital](/en/lean-hospital/).
 
 ## What does a good card look like?
 
@@ -65,8 +65,6 @@ Seven details suffice:
 - **Submitter:** with name and professional group.
 - **Date:** starts the clock for the first response.
 
-A card that takes much longer than a minute to fill in stays unwritten in the middle of a shift.
-
 ## Which phases does a card pass through?
 
 A card passes through five phases that follow the PDCA cycle, the improvement loop of Plan, Do, Check and Act after W. Edwards Deming. Every phase ends with a result that the submitter learns about.
@@ -79,55 +77,57 @@ A card passes through five phases that follow the PDCA cycle, the improvement lo
 | Checking effect | Check | The effect is observed or measured. |
 | Closed | Act | The measure counts as the new standard. |
 
-A sixth outcome sits off this path: "declined, with a reason". A reasoned rejection is feedback too; a card that never gets an answer is the worst outcome.
+A sixth outcome sits off this path: "declined, with a reason". A reasoned rejection is feedback too; the worst outcome is no answer.
 
-Anna's card VK-0402 shows the path. On 4 November ward manager M. Weber takes it on in the huddle. On 6 November the cause is found: after discharges the poles stay in the room. On 10 November the team decides on a fixed parking spot at the nurses' station; since 25 November it has been checking the effect. Search time in the early shift fell from about 12 to about 3 minutes. All names, dates and values in this example are invented.
+Anna's card VK-0402 shows the path. On 4 November ward manager M. Weber takes it on in the huddle; on 6 November the cause is found. On 10 November the team decides on a fixed parking spot at the nurses' station; since 25 November it has been checking the effect. Search time in the early shift fell from about 12 to about 3 minutes. All names, dates and values in this example are invented.
 
-The fixed parking spot is a small piece of [standard work in nursing](/en/standard-work-nursing/): an object with a fixed place that every shift knows.
+The fixed parking spot is a small piece of [standard work in nursing](/en/standard-work-nursing/): an object with a fixed place.
 
 ## How does a team think a problem through before acting?
 
-With a short backlog per card, filled in during "in review": the problem in detail, five times "Why?", the target state, a solution approach and the complexity. Without it, everything annoying lands on the board and the team grabs the first solution.
+With a 5-Why cycle per card, walked during "in review": first the context, then five times "Why?", then the root cause and from it a solution proposal. Without it, everything annoying lands on the board and the team grabs the first solution.
 
-The 5 Whys come from the Toyota Production System: ask why until you reach a cause the team can change. For VK-0402, five answers lead from "The poles are still standing in the patient rooms" to "There is no fixed place the poles could be brought back to". Only this cause makes the fixed parking spot the obvious measure.
+First the context, in four questions: Where exactly? When and how often? Who is affected? What are the consequences? For VK-0402: the corridor by rooms 401 to 412, the early shift four days in five, nurses and infusion patients, about 12 minutes of searching per shift. That shows how big the problem is.
+
+The 5 Whys come from the Toyota Production System: each answer becomes the next question until the team reaches a cause it can change. For VK-0402 the chain runs from "The poles are still standing in the patient rooms" to the root cause "The poles have no fixed place and returning them is part of no routine". The solution proposal starts right there: a marked parking spot and the return on the discharge checklist.
 
 The complexity shows whether a solution is realistic on the ward. Low: the team solves it. Medium: another department joins. High: it needs budget or a hospital decision, and then a reasoned rejection beats a card waiting for months.
 
-![Backlog of card VK-0402: problem in detail, five answers to "Why?" with the root cause, target state, solution approach and complexity "low"](/assets/img/posts/verbesserungskarten-backlog.webp)
+![5-Why cycle of card VK-0402: the context on the left, problem, five answers to "Why?", root cause and solution proposal on the right](/assets/img/posts/verbesserungskarten-5-why.webp)
 
-On the board from this article, a card stays in "in review" until 5 Whys, target state, solution approach and complexity are filled in.
+On the board, "Weiter" (next) walks through the cycle and shows the previous answer with every why. It is modelled on the Peakboard template "Digital 5 Why Analysis". A card stays in "in review" until context, root cause, target state, solution proposal and complexity are filled in.
 
 ## Why do submitters need a history of their card?
 
 Because an idea without an answer has vanished for the person who submitted it. Someone who hears nothing twice writes no third card. A history per card keeps the return channel open.
 
-Improvement cards themselves are hardly studied; incident reporting, the closest related field, is. Evans and colleagues surveyed 186 doctors and 587 nurses in six hospitals in South Australia. The most frequently stated barrier was lack of feedback: 57.7 percent of doctors and 61.8 percent of nurses agreed. The authors explicitly recommend giving feedback to reporters.
+Improvement cards are hardly studied; incident reporting is. Evans and colleagues surveyed 186 doctors and 587 nurses in six hospitals in South Australia. The most frequently stated barrier was lack of feedback: 57.7 percent of doctors and 61.8 percent of nurses agreed. The authors recommend giving reporters feedback.
 
-Silence is common too. Schwappach and Gehring (Swiss Patient Safety Foundation) surveyed 1,013 doctors and nurses from nine oncology departments: 37 percent had stayed silent at least once despite information that might have prevented an incident. Those who felt psychologically safe stayed silent less often.
+Schwappach and Gehring (Swiss Patient Safety Foundation) surveyed 1,013 doctors and nurses from nine oncology departments: 37 percent had stayed silent at least once despite information that might have prevented an incident. Those who felt psychologically safe stayed silent less often.
 
-Both studies concern safety concerns and incident reports. Transferring them to improvement ideas is plausible, but the studies did not measure it.
+Both studies concern safety reports; the transfer to improvement ideas is plausible but unmeasured.
 
-A history answers three questions that submitters would otherwise have to ask in the corridor: Where is my card? Who is looking after it? What has happened so far?
+A history answers three questions submitters would otherwise ask in the corridor: Where is my card? Who is looking after it? What has happened so far?
 
 ## Analogue or digital: what does a touchscreen at the nurses' station add?
 
-A pinboard of paper cards suffices at first but records a card's history poorly. A digital board records every step automatically and shows it to everyone passing by. Why visibility changes teamwork is covered in the piece on [visual management](/en/make-the-work-visible-visual-management-and-the-real-time-hospital-board/).
+A pinboard of paper cards suffices at first but records a card's history poorly. A digital board records every step and shows it to everyone passing. Why visibility changes teamwork is covered in the piece on [visual management](/en/make-the-work-visible-visual-management-and-the-real-time-hospital-board/).
 
 For this article, the application "Verbesserungskarten Station 4B" was built with Peakboard for a large 1920 × 1080 touchscreen. Peakboard is a low-code platform for real-time dashboards from industry (manufacturing and logistics), whose boards work just as well for wards, emergency departments and operating areas.
 
-The image above shows the overview: five phase columns and four metrics, among them the days to first feedback (target: three at most) and, in red, cards without feedback for over five days. All values are invented sample data.
+The image above shows the overview: five phase columns and four metrics, such as the days to first feedback and, in red, cards without feedback for over five days. All values are invented sample data.
 
-![Detail view of card VK-0402: phase tracker with "checking effect" highlighted, the dated history with the backlog button and the box "at a glance"](/assets/img/posts/verbesserungskarten-verlauf.webp)
+![Detail view of VK-0402: phase tracker with "checking effect" highlighted, the dated history and the box "at a glance"](/assets/img/posts/verbesserungskarten-verlauf.webp)
 
-The detail view answers "Where is my card?": the phase tracker shows the current phase and its days, the history every step with date, time and person. At the top right, "Backlog: Problem & Zielbild" opens the card's backlog.
+The detail view answers "Where is my card?": the phase tracker shows the current phase and its days, the history every step with date, time and person. "Backlog: Problem & Zielbild" opens the backlog and from there the 5-Why cycle.
 
 ## How do you submit a card at the touchscreen?
 
-In about a minute, at the screen. The submitter taps a category, an area and their name and types two sentences: the problem and the target state, without which the board refuses the card. It lands under "submitted" with an automatic number; whys, solution approach and complexity follow in the huddle.
+In about a minute, at the screen. The submitter taps a category, an area and their name and types two sentences: the problem and the target state, without which the board refuses the card. It lands under "submitted" with an automatic number; the 5-Why cycle and complexity follow in the huddle.
 
-![Screen "new card" in French: category and area tiles, text fields for problem and target state, the submitter and the language switch](/assets/img/posts/verbesserungskarten-neue-karte-fr.webp)
+![Screen "new card" in French: category, area, problem, target state, submitter and the language switch](/assets/img/posts/verbesserungskarten-neue-karte-fr.webp)
 
-The image shows the French version; every screen switches language via DE · EN · FR. The application carries its own sample data and needs no server.
+The image shows the French version; every screen switches via DE · EN · FR. The application carries its own sample data and needs no server.
 
 **Trying it needs no IT project: the Peakboard Designer is free, and the board from this article is available here on the blog.** Download [verbesserungskarten-board.pbmx](/assets/pbmx/verbesserungskarten-board.pbmx), open it in the Designer and swap the sample cards for your own.
 
