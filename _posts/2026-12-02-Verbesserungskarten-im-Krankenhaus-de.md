@@ -13,6 +13,7 @@ image_full: true
 ai_disclosure:
   text: ai-generated
   image: screenshot
+last_modified_at: 2026-12-03 00:00:00 +0000
 permalink: /de/verbesserungskarte/
 translation_url: /en/improvement-cards/
 live_app:
@@ -41,7 +42,7 @@ read_more_links:
     name_de: "Lean Hospital: Was Lean Management im Krankenhaus wirklich leistet"
 ---
 
-**Das Wichtigste in Kürze:** Eine Verbesserungskarte hält ein Problem aus dem Stationsalltag schriftlich fest und durchläuft im Huddle fünf Phasen vom Eingang bis zum Abschluss. In einer Befragung von 773 Ärztinnen, Ärzten und Pflegekräften aus sechs Krankenhäusern in South Australia war fehlende Rückmeldung das am häufigsten genannte Hindernis, einen Zwischenfall zu melden; bei den Pflegekräften stimmten 61,8 Prozent zu. Ein Verlauf je Karte mit Datum, Person und Ergebnis jeder Phase zeigt der einreichenden Person jederzeit, wo ihre Idee steht. Diese sichtbare Rückmeldung entscheidet darüber, ob ein Stationsteam weiter Karten schreibt.
+**Das Wichtigste in Kürze:** Eine Verbesserungskarte hält ein Problem aus dem Stationsalltag samt Zielbild schriftlich fest und durchläuft im Huddle fünf Phasen vom Eingang bis zum Abschluss; vor der Umsetzung klärt das Team Ursache, Lösungsweg und Komplexität. In einer Befragung von 773 Ärztinnen, Ärzten und Pflegekräften aus sechs Krankenhäusern in South Australia war fehlende Rückmeldung das am häufigsten genannte Hindernis, einen Zwischenfall zu melden; bei den Pflegekräften stimmten 61,8 Prozent zu. Ein Verlauf je Karte mit Datum, Person und Ergebnis jeder Phase zeigt der einreichenden Person jederzeit, wo ihre Idee steht. Diese sichtbare Rückmeldung entscheidet darüber, ob ein Stationsteam weiter Karten schreibt.
 
 Anna K. aus der Pflege sucht am Morgen des 3. November wieder einmal einen Infusionsständer und schreibt eine Karte: "Infusionsständer fehlen morgens im Flur." Ob daraus eine Veränderung wird, hängt davon ab, was in den nächsten Tagen mit der Karte passiert und ob Anna davon erfährt. Annas Karte ist ein erfundenes Beispiel, das sich durch den ganzen Artikel zieht.
 
@@ -51,22 +52,23 @@ Eine Verbesserungskarte ist ein kurz beschriebenes Problem oder eine Idee aus de
 
 In Lean-Teams heißt dasselbe Werkzeug auch Kaizen-Karte oder Ideenkarte. Kaizen ist der japanische Begriff für die Verbesserung in vielen kleinen Schritten. Die Karte ist das Instrument auf Stationsebene; der kontinuierliche Verbesserungsprozess (KVP) als Methode für das ganze Haus ist ein eigenes Thema.
 
-Bearbeitet werden die Karten im Huddle, der kurzen täglichen Stehbesprechung des Teams am Board. Wie Verbesserungsarbeit in die Organisation eines ganzen Hauses passt, beschreibt der Überblick [Lean Hospital](/de/lean-hospital/).
+Bearbeitet werden die Karten im Huddle, der kurzen täglichen Stehbesprechung am Board. Wie Verbesserungsarbeit in ein ganzes Haus passt, beschreibt der Überblick [Lean Hospital](/de/lean-hospital/).
 
 ## Wie sieht eine gute Karte aus?
 
-Eine gute Karte beschreibt ein beobachtetes Problem in einem Satz und lässt die Lösung zunächst offen. "Infusionsständer fehlen morgens im Flur" ist eine brauchbare Karte. "Wir brauchen mehr Infusionsständer" wäre bereits eine Lösung, und zwar eine, die sich im Beispiel als falsch herausstellt: Ständer gab es genug, sie standen am falschen Ort.
+Eine gute Karte beschreibt ein beobachtetes Problem in einem Satz, dazu ein Zielbild, und lässt den Lösungsweg zunächst offen. "Infusionsständer fehlen morgens im Flur" ist eine brauchbare Karte. "Wir brauchen mehr Infusionsständer" wäre bereits eine Lösung, und zwar eine, die sich im Beispiel als falsch herausstellt: Ständer gab es genug, sie standen am falschen Ort. Das Zielbild dazu: Um 7 Uhr stehen genug Ständer an einem festen Platz.
 
-Sechs Angaben reichen:
+Sieben Angaben reichen:
 
 - **Nummer:** fortlaufend, damit jede Karte im Huddle eindeutig benannt ist, etwa VK-0402.
 - **Problem:** ein Satz, beobachtet und konkret.
+- **Zielbild:** ein Satz, woran die Station merkt, dass das Problem gelöst ist.
 - **Kategorie:** Patientensicherheit, Verschwendung und Suchen, Kommunikation oder Material.
 - **Bereich:** Zimmer, Flur, Stützpunkt oder Lager.
 - **Einreichende Person:** mit Namen und Berufsgruppe.
 - **Datum:** der Tag, ab dem die Frist für die erste Rückmeldung läuft.
 
-Eine Karte, deren Ausfüllen länger als eine Minute dauert, bleibt im Schichtalltag ungeschrieben.
+Eine Karte, deren Ausfüllen deutlich länger als eine Minute dauert, bleibt im Schichtalltag ungeschrieben.
 
 ## Welche Phasen durchläuft eine Karte?
 
@@ -82,9 +84,21 @@ Eine Karte durchläuft fünf Phasen, die dem PDCA-Zyklus folgen, dem Verbesserun
 
 Neben diesem Pfad gibt es einen sechsten Ausgang: "Abgelehnt, mit Begründung". Auch eine Ablehnung ist eine Rückmeldung, sofern sie einen Grund nennt. Eine Karte ohne Antwort ist dagegen der schlechteste Ausgang von allen.
 
-Annas Karte VK-0402 zeigt den Weg. Am 4. November kommt sie in den Huddle, Stationsleitung M. Weber übernimmt. Am 6. November ist die Ursache gefunden: Nach Entlassungen bleiben die Ständer im Zimmer. Am 10. November beschließt das Team einen festen Parkplatz am Stützpunkt und nimmt das Zurückbringen in die Entlass-Checkliste auf. Seit dem 20. November gilt die Regel, seit dem 25. November prüft das Team die Wirkung. Die Suchzeit in der Frühschicht sank von etwa 12 auf etwa 3 Minuten. Abgeschlossen werden soll die Karte im Huddle am 9. Dezember. Alle Namen, Daten und Werte dieses Beispiels sind erfunden.
+Annas Karte VK-0402 zeigt den Weg. Am 4. November kommt sie in den Huddle, Stationsleitung M. Weber übernimmt. Am 6. November ist die Ursache gefunden: Nach Entlassungen bleiben die Ständer im Zimmer. Am 10. November beschließt das Team einen festen Parkplatz am Stützpunkt, seit dem 25. November prüft es die Wirkung. Die Suchzeit in der Frühschicht sank von etwa 12 auf etwa 3 Minuten. Alle Namen, Daten und Werte dieses Beispiels sind erfunden.
 
 Der feste Parkplatz ist ein kleines Stück [Standardarbeit in der Pflege](/de/standardarbeit-pflege/): ein Gegenstand mit einem festen Ort, den jede Schicht kennt.
+
+## Wie denkt ein Team das Problem durch, bevor es handelt?
+
+Mit einem kurzen Backlog je Karte, den das Team in der Phase "In Prüfung" ausfüllt: das Problem genau beschrieben, fünfmal "Warum?", das Zielbild, ein Lösungsweg und die Komplexität. Ohne diesen Schritt landet auf dem Board alles, was nervt, und das Team greift zur ersten Lösung.
+
+Die Fünf-Warum-Frage stammt aus dem Toyota-Produktionssystem: Das Team fragt so lange nach dem Warum, bis es bei einer Ursache ankommt, die es selbst ändern kann. Bei VK-0402 führen fünf Antworten von "Die Ständer stehen noch in den Zimmern" bis zu "Für die Ständer gibt es keinen festen Platz". Erst diese Ursache macht den festen Stellplatz zur naheliegenden Maßnahme.
+
+Die Komplexität zeigt, ob eine Lösung auf der Station realistisch ist. Gering: Das Team löst es selbst. Mittel: Eine andere Abteilung muss mitmachen. Hoch: Es braucht Budget oder eine Entscheidung des Hauses. Dann ist eine begründete Ablehnung ehrlicher als eine Karte, die monatelang wartet.
+
+![Backlog der Karte VK-0402: links das genau beschriebene Problem, fünf Warum-Antworten und darunter die eigentliche Ursache, rechts Zielbild, Lösungsweg und die Komplexität "Gering"](/assets/img/posts/verbesserungskarten-backlog.webp)
+
+Im Board aus diesem Artikel bleibt eine Karte in "In Prüfung" stehen, bis 5× Warum, Zielbild, Lösungsweg und Komplexität eingetragen sind.
 
 ## Warum brauchen Einreichende einen Verlauf ihrer Karte?
 
@@ -96,27 +110,27 @@ Eine zweite Studie zeigt, wie verbreitet Schweigen ist. Schwappach und Gehring v
 
 Beide Studien betreffen Sicherheitsbedenken und Meldungen. Die Übertragung auf Verbesserungsideen liegt nahe, gemessen haben die Studien sie allerdings nicht.
 
-Ein Verlauf beantwortet drei Fragen, die Einreichende sonst im Flur stellen müssten: Wo ist meine Karte? Wer kümmert sich? Was ist schon passiert? Eine Verbesserungskarte ohne sichtbaren Verlauf ist für die einreichende Person nach dem Abgeben eine Leerstelle.
+Ein Verlauf beantwortet drei Fragen, die Einreichende sonst im Flur stellen müssten: Wo ist meine Karte? Wer kümmert sich? Was ist schon passiert?
 
 ## Analog oder digital: Was leistet ein Touchscreen am Stützpunkt?
 
-Eine Pinnwand mit Papierkarten reicht für den Anfang, den Verlauf einer Karte hält sie aber schlecht fest. Notizen landen auf der Rückseite, Phasenwechsel bleiben ohne Datum. Ein digitales Board schreibt jeden Schritt automatisch mit und zeigt ihn allen, die vorbeigehen. Warum Sichtbarkeit Teamarbeit verändert, beschreibt der Beitrag zum [visuellen Management](/de/die-arbeit-sichtbar-machen-visuelles-management-im-krankenhaus/).
+Eine Pinnwand mit Papierkarten reicht für den Anfang, den Verlauf einer Karte hält sie aber schlecht fest. Ein digitales Board schreibt jeden Schritt automatisch mit und zeigt ihn allen, die vorbeigehen. Warum Sichtbarkeit Teamarbeit verändert, beschreibt der Beitrag zum [visuellen Management](/de/die-arbeit-sichtbar-machen-visuelles-management-im-krankenhaus/).
 
 Für diesen Artikel ist mit Peakboard die Anwendung "Verbesserungskarten Station 4B" entstanden, gebaut für einen großen Touchscreen mit 1920 × 1080 Pixeln. Peakboard ist eine Low-Code-Plattform für Echtzeit-Dashboards aus der Industrie (Produktion und Logistik), deren Boards sich genauso für Stationen, Notaufnahmen und OP-Bereiche einsetzen lassen.
 
-Das Bild oben zeigt die Übersicht: fünf Spalten entlang der Phasen, jede Kachel mit Nummer, Titel, einreichender Person und Berufsgruppe, dazu die Tage in der aktuellen Phase oder den nächsten Termin. Vier Kennzahlen stehen darüber, darunter die Tage bis zur ersten Rückmeldung (Ziel: höchstens drei) und, rot markiert, Karten ohne Rückmeldung seit mehr als fünf Tagen. "Meine Karten" rahmt die Karten einer Person orange ein. Alle Werte auf dem Board sind erfundene Beispieldaten.
+Das Bild oben zeigt die Übersicht: fünf Spalten entlang der Phasen, darüber vier Kennzahlen, darunter die Tage bis zur ersten Rückmeldung (Ziel: höchstens drei) und, rot markiert, Karten ohne Rückmeldung seit mehr als fünf Tagen. Alle Werte auf dem Board sind erfundene Beispieldaten.
 
-![Detailansicht der Verbesserungskarte VK-0402: Phasenbalken mit hervorgehobener Phase "Wirksamkeit prüfen", links der datierte Verlauf von der Einreichung durch Anna K. bis zur gestrichelten Abschlussprüfung am 09.12., rechts der Kasten "Auf einen Blick" mit Verantwortlicher und nächstem Schritt](/assets/img/posts/verbesserungskarten-verlauf.webp)
+![Detailansicht der Verbesserungskarte VK-0402: Phasenbalken mit hervorgehobener Phase "Wirksamkeit prüfen", links der datierte Verlauf mit der Schaltfläche zum Backlog, rechts der Kasten "Auf einen Blick" mit Verantwortlicher und nächstem Schritt](/assets/img/posts/verbesserungskarten-verlauf.webp)
 
-Die Detailansicht beantwortet die Frage "Wo ist meine Karte?". Der Phasenbalken zeigt die aktuelle Phase mit "seit 25.11. · 7 Tage", der Verlauf darunter jeden bisherigen Schritt, automatisch mit Datum, Uhrzeit und Person, und gestrichelt den nächsten.
+Die Detailansicht beantwortet die Frage "Wo ist meine Karte?". Der Phasenbalken zeigt die aktuelle Phase und die Tage darin, der Verlauf jeden bisherigen Schritt mit Datum, Uhrzeit und Person, gestrichelt den nächsten. Oben rechts führt "Backlog: Problem & Zielbild" zum Backlog der Karte.
 
 ## Wie reicht man eine Karte am Touchscreen ein?
 
-In weniger als einer Minute, direkt am Bildschirm. Die Einreichende tippt Kategorie, Bereich und ihren Namen an und schreibt das Problem in einem Satz. Die Karte landet mit automatisch vergebener Nummer und ihrem ersten Verlaufseintrag in der Spalte "Eingereicht".
+In etwa einer Minute, direkt am Bildschirm. Die Einreichende tippt Kategorie, Bereich und ihren Namen an und schreibt zwei Sätze: das Problem und das Zielbild. Ohne Zielbild nimmt das Board die Karte nicht an. Sie landet mit automatisch vergebener Nummer und ihrem ersten Verlaufseintrag in der Spalte "Eingereicht"; Warum-Fragen, Lösungsweg und Komplexität folgen im Huddle.
 
-![Bildschirmseite "Neue Karte" auf Französisch: Kacheln für vier Kategorien und vier Stationsbereiche, ein Feld für die einreichende Person, ein Textfeld für das Problem und die Sprachumschaltung DE · EN · FR](/assets/img/posts/verbesserungskarten-neue-karte-fr.webp)
+![Bildschirmseite "Neue Karte" auf Französisch: Kacheln für vier Kategorien und vier Stationsbereiche, je ein Textfeld für Problem und Zielbild, die einreichende Person und die Sprachumschaltung DE · EN · FR](/assets/img/posts/verbesserungskarten-neue-karte-fr.webp)
 
-Das Bild zeigt die französische Fassung. Jede Bildschirmseite lässt sich über DE · EN · FR zwischen Deutsch, Englisch und Französisch umschalten, was mehrsprachigen Teams hilft. Die Anwendung bringt ihre Beispieldaten selbst mit und läuft ohne Server oder anderes System.
+Das Bild zeigt die französische Fassung; jede Bildschirmseite lässt sich über DE · EN · FR umschalten. Die Anwendung bringt ihre Beispieldaten selbst mit und läuft ohne Server.
 
 **Ausprobieren lässt sich das ohne IT-Projekt: Der Peakboard Designer ist kostenlos, und das Board aus diesem Artikel liegt hier im Blog bereit.** [verbesserungskarten-board.pbmx](/assets/pbmx/verbesserungskarten-board.pbmx) herunterladen, im Designer öffnen und die Beispielkarten gegen die eigenen austauschen.
 
